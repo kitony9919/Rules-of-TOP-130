@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>우리 규칙 안내</title>
   <style>
+    html {
+      scroll-behavior: smooth;
+    }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
       line-height: 1.65;
@@ -26,6 +29,14 @@
     ul { padding-left: 20px; margin: 8px 0 0; }
     li { margin-bottom: 8px; }
     .meta { color: #57606a; font-size: 0.9rem; }
+    .toc a {
+      color: #0969da;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .toc a:hover {
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
@@ -35,7 +46,16 @@
     <p>모두가 편안하고 안전하게 지키기 위한 기본 규칙입니다.</p>
   </div>
 
-  <div class="card">
+  <div class="card toc">
+    <h2>목차 (빠른 이동)</h2>
+    <ul>
+      <li><a href="#rule-1">1. 생활 및 기본 예절</a></li>
+      <li><a href="#rule-2">2. 주의사항 및 예외 기준</a></li>
+      <li><a href="#rule-3">3. 추가 규칙 제목</a></li>
+    </ul>
+  </div>
+
+  <div class="card" id="rule-1">
     <h2>1. 생활 및 기본 예절</h2>
     <ul>
       <li><strong>시간 엄수:</strong> 약속 및 정해진 시간은 최소 5분 전에 준비합니다.</li>
@@ -43,11 +63,19 @@
     </ul>
   </div>
 
-  <div class="card">
+  <div class="card" id="rule-2">
     <h2>2. 주의사항 및 예외 기준</h2>
     <ul>
       <li><strong>긴급 상황:</strong> 안전이나 건강과 관련된 문제는 규칙보다 우선합니다.</li>
       <li><strong>규칙 변경:</strong> 수정이 필요할 때는 사유를 남기고 합의 후 반영합니다.</li>
+    </ul>
+  </div>
+
+  <div class="card" id="rule-3">
+    <h2>3. 추가 규칙 제목</h2>
+    <ul>
+      <li><strong>항목 제목 1:</strong> 구체적인 규칙 내용을 여기에 적습니다.</li>
+      <li><strong>항목 제목 2:</strong> 구체적인 규칙 내용을 여기에 적습니다.</li>
     </ul>
   </div>
 </body>
