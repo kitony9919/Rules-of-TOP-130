@@ -3,19 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>우리 규칙 안내</title>
+  <title>우리 규칙 안내 / Rules Guide</title>
   <style>
     html {
       scroll-behavior: smooth;
     }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Hiragino Sans", sans-serif;
       line-height: 1.65;
       max-width: 760px;
       margin: 0 auto;
       padding: 24px 18px 60px;
       color: #1f2328;
       background: #f6f8fa;
+    }
+    .lang-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .lang-btn {
+      background: #ffffff;
+      border: 1px solid #d0d7de;
+      border-radius: 20px;
+      padding: 6px 14px;
+      font-size: 0.92rem;
+      cursor: pointer;
+      color: #1f2328;
+      transition: all 0.15s ease;
+    }
+    .lang-btn:hover {
+      background: #eaeef2;
+    }
+    .lang-btn.active {
+      background: #0969da;
+      color: #ffffff;
+      border-color: #0969da;
+      font-weight: 600;
     }
     .card {
       background: #ffffff;
@@ -37,46 +63,145 @@
     .toc a:hover {
       text-decoration: underline;
     }
+    /* 선택되지 않은 언어 영역 숨김 */
+    [data-lang] {
+      display: none;
+    }
+    [data-lang].show {
+      display: block;
+    }
   </style>
 </head>
 <body>
-  <div class="card">
-    <h1>상세 규칙 안내</h1>
-    <p class="meta">최종 수정일: 2026-11-30</p>
-    <p>모두가 편안하고 안전하게 지키기 위한 기본 규칙입니다.</p>
+
+  <!-- 상단 국기 언어 선택 버튼 -->
+  <div class="lang-bar">
+    <button class="lang-btn active" onclick="setLang('ko')">🇰🇷 한국어</button>
+    <button class="lang-btn" onclick="setLang('en')">🇺🇸 English</button>
+    <button class="lang-btn" onclick="setLang('ja')">🇯🇵 日本語</button>
   </div>
 
-  <div class="card toc">
-    <h2>목차 (빠른 이동)</h2>
-    <ul>
-      <li><a href="#rule-1">1. 생활 및 기본 예절</a></li>
-      <li><a href="#rule-2">2. 주의사항 및 예외 기준</a></li>
-      <li><a href="#rule-3">3. 추가 규칙 제목</a></li>
-    </ul>
+  <!-- ================= 🇰🇷 한국어 영역 ================= -->
+  <div data-lang="ko" class="show">
+    <div class="card">
+      <h1>상세 규칙 안내</h1>
+      <p class="meta">최종 수정일: 2026-11-30</p>
+      <p>모두가 편안하고 안전하게 지키기 위한 기본 규칙입니다.</p>
+    </div>
+
+    <div class="card toc">
+      <h2>목차 (빠른 이동)</h2>
+      <ul>
+        <li><a href="#ko-rule-1">1. 생활 및 기본 예절</a></li>
+        <li><a href="#ko-rule-2">2. 주의사항 및 예외 기준</a></li>
+      </ul>
+    </div>
+
+    <div class="card" id="ko-rule-1">
+      <h2>1. 생활 및 기본 예절</h2>
+      <ul>
+        <li><strong>시간 엄수:</strong> 약속 및 정해진 시간은 최소 5분 전에 준비합니다.</li>
+        <li><strong>정리정돈:</strong> 사용한 물건은 제자리에 두고 다음 사람이 쓰기 편하게 정리합니다.</li>
+      </ul>
+    </div>
+
+    <div class="card" id="ko-rule-2">
+      <h2>2. 주의사항 및 예외 기준</h2>
+      <ul>
+        <li><strong>긴급 상황:</strong> 안전이나 건강과 관련된 문제는 규칙보다 우선합니다.</li>
+        <li><strong>규칙 변경:</strong> 수정이 필요할 때는 사유를 남기고 합의 후 반영합니다.</li>
+      </ul>
+    </div>
   </div>
 
-  <div class="card" id="rule-1">
-    <h2>1. 생활 및 기본 예절</h2>
-    <ul>
-      <li><strong>시간 엄수:</strong> 약속 및 정해진 시간은 최소 5분 전에 준비합니다.</li>
-      <li><strong>정리정돈:</strong> 사용한 물건은 제자리에 두고 다음 사람이 쓰기 편하게 정리합니다.</li>
-    </ul>
+  <!-- ================= 🇺🇸 English 영역 ================= -->
+  <div data-lang="en">
+    <div class="card">
+      <h1>Detailed Rules Guide</h1>
+      <p class="meta">Last updated: 2026-11-30</p>
+      <p>Basic rules for everyone to stay comfortable and safe.</p>
+    </div>
+
+    <div class="card toc">
+      <h2>Table of Contents</h2>
+      <ul>
+        <li><a href="#en-rule-1">1. Daily Etiquette &amp; Basics</a></li>
+        <li><a href="#en-rule-2">2. Precautions &amp; Exceptions</a></li>
+      </ul>
+    </div>
+
+    <div class="card" id="en-rule-1">
+      <h2>1. Daily Etiquette &amp; Basics</h2>
+      <ul>
+        <li><strong>Punctuality:</strong> Please be ready at least 5 minutes before scheduled times.</li>
+        <li><strong>Tidiness:</strong> Return used items to their original place for the next person.</li>
+      </ul>
+    </div>
+
+    <div class="card" id="en-rule-2">
+      <h2>2. Precautions &amp; Exceptions</h2>
+      <ul>
+        <li><strong>Emergencies:</strong> Safety and health always take priority over standard rules.</li>
+        <li><strong>Rule Updates:</strong> Any changes require a clear reason and mutual agreement.</li>
+      </ul>
+    </div>
   </div>
 
-  <div class="card" id="rule-2">
-    <h2>2. 주의사항 및 예외 기준</h2>
-    <ul>
-      <li><strong>긴급 상황:</strong> 안전이나 건강과 관련된 문제는 규칙보다 우선합니다.</li>
-      <li><strong>규칙 변경:</strong> 수정이 필요할 때는 사유를 남기고 합의 후 반영합니다.</li>
-    </ul>
+  <!-- ================= 🇯🇵 日本語 영역 ================= -->
+  <div data-lang="ja">
+    <div class="card">
+      <h1>詳細ルール案内</h1>
+      <p class="meta">最終更新日: 2026-11-30</p>
+      <p>全員が快適かつ安全に過ごすための基本ルールです。</p>
+    </div>
+
+    <div class="card toc">
+      <h2>目次（クイック移動）</h2>
+      <ul>
+        <li><a href="#ja-rule-1">1. 生活および基本マナー</a></li>
+        <li><a href="#ja-rule-2">2. 注意事項および例外基準</a></li>
+      </ul>
+    </div>
+
+    <div class="card" id="ja-rule-1">
+      <h2>1. 生活および基本マナー</h2>
+      <ul>
+        <li><strong>時間厳守:</strong> 約束や決められた時間の最低5分前には準備を終えます。</li>
+        <li><strong>整理整頓:</strong> 使用した物は元の場所に戻し、次の人が使いやすいように整えます。</li>
+      </ul>
+    </div>
+
+    <div class="card" id="ja-rule-2">
+      <h2>2. 注意事項および例外基準</h2>
+      <ul>
+        <li><strong>緊急時:</strong> 安全や健康に関わる問題はルールよりも優先されます。</li>
+        <li><strong>ルール変更:</strong> 修正が必要な場合は理由を残し、合意の上で反映します。</li>
+      </ul>
+    </div>
   </div>
 
-  <div class="card" id="rule-3">
-    <h2>3. 추가 규칙 제목</h2>
-    <ul>
-      <li><strong>항목 제목 1:</strong> 구체적인 규칙 내용을 여기에 적습니다.</li>
-      <li><strong>항목 제목 2:</strong> 구체적인 규칙 내용을 여기에 적습니다.</li>
-    </ul>
-  </div>
+  <script>
+    function setLang(lang) {
+      // 모든 언어 블록 숨기고 선택한 언어만 표시
+      document.querySelectorAll('[data-lang]').forEach(el => {
+        el.classList.toggle('show', el.getAttribute('data-lang') === lang);
+      });
+
+      // 버튼 활성화 색상 변경
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('onclick').includes("'" + lang + "'"));
+      });
+
+      // HTML 언어 속성 및 사용자 선택 저장
+      document.documentElement.lang = lang;
+      localStorage.setItem('preferredLang', lang);
+    }
+
+    // 페이지 접속 시 이전에 선택한 언어가 있으면 자동 적용
+    const savedLang = localStorage.getItem('preferredLang');
+    if (savedLang && document.querySelector('[data-lang="' + savedLang + '"]')) {
+      setLang(savedLang);
+    }
+  </script>
 </body>
 </html>
