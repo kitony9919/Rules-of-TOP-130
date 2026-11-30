@@ -1,16 +1,12 @@
 <!DOCTYPE html>
-<html lang="ko" dir="ltr">
+<html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rules of TOP#130</title>
   <style>
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 68px;
-    }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", Roboto, sans-serif;
       line-height: 1.65;
       max-width: 820px;
       margin: 0 auto;
@@ -38,8 +34,8 @@
       background: #ffffff;
       border: 1px solid #d0d7de;
       border-radius: 20px;
-      padding: 6px 13px;
-      font-size: 0.88rem;
+      padding: 6px 14px;
+      font-size: 0.9rem;
       cursor: pointer;
       color: #1f2328;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
@@ -81,7 +77,7 @@
       border-bottom-color: #ffcecb;
     }
     ul, ol {
-      padding-inline-start: 20px;
+      padding-left: 20px;
       margin: 8px 0 0;
     }
     li {
@@ -115,20 +111,6 @@
       -moz-columns: 2;
     }
     @media (max-width: 560px) {
-      html {
-        scroll-padding-top: 106px;
-      }
-      body {
-        padding-top: 106px;
-      }
-      .lang-bar {
-        gap: 6px;
-        padding: 8px 10px;
-      }
-      .lang-btn {
-        padding: 5px 10px;
-        font-size: 0.82rem;
-      }
       .toc ul {
         columns: 1;
       }
@@ -155,17 +137,15 @@
   <div class="lang-bar">
     <button class="lang-btn active" onclick="setLang('ko')">🇰🇷 한국어</button>
     <button class="lang-btn" onclick="setLang('en')">🇺🇸🇬🇧 English</button>
-    <button class="lang-btn" onclick="setLang('ar-eg')">🇪🇬 مصرى / العربية</button>
-    <button class="lang-btn" onclick="setLang('fr')">🇫🇷 Français</button>
   </div>
 
   <!-- ================= 🇰🇷 한국어 영역 ================= -->
-  <div data-lang="ko" class="show" dir="ltr">
+  <div data-lang="ko" class="show">
     <div class="card">
       <h1>Rules of TOP#130</h1>
       <div class="update-box">
         <p><strong>최종수정일:</strong> 2026-12-01</p>
-        <p><strong>최종수정내용:</strong> 채집 미완료 복귀 규칙 추가, 함정 금고 작전 및 마피아 습격 규칙 업데이트, 다국어(이집트어·프랑스어) 추가</p>
+        <p><strong>최종수정내용:</strong> 채집 미완료 복귀 규칙 추가, 함정 금고 작전 및 마피아 습격 규칙 업데이트, 언어 버튼 상단 고정 및 목차 중앙 이동 적용</p>
       </div>
       <p class="intro-lead">TOP#130 연맹원 모두가 반드시 지켜야할 규칙</p>
     </div>
@@ -343,12 +323,12 @@
   </div>
 
   <!-- ================= 🇺🇸🇬🇧 English 영역 ================= -->
-  <div data-lang="en" dir="ltr">
+  <div data-lang="en">
     <div class="card">
       <h1>Rules of TOP#130</h1>
       <div class="update-box">
         <p><strong>Last Updated:</strong> 2026-12-01</p>
-        <p><strong>Latest Changes:</strong> Added returning to unfinished gathering nodes, updated Trap Vault (King of Robbers) &amp; Mafia Raid rules, added Egyptian &amp; French translations</p>
+        <p><strong>Latest Changes:</strong> Added returning to unfinished gathering nodes, updated Trap Vault (King of Robbers) &amp; Mafia Raid rules, pinned language bar &amp; centered TOC jump</p>
       </div>
       <p class="intro-lead">Mandatory rules that all TOP#130 alliance members must follow</p>
     </div>
@@ -525,377 +505,10 @@
     </div>
   </div>
 
-  <!-- ================= 🇪🇬 مصرى / العربية 영역 ================= -->
-  <div data-lang="ar-eg" dir="rtl">
-    <div class="card">
-      <h1>Rules of TOP#130</h1>
-      <div class="update-box">
-        <p><strong>آخر تعديل:</strong> 2026-12-01</p>
-        <p><strong>أحدث التعديلات:</strong> إضافة قاعدة الرجوع لتكملة جمع الموارد، تحديث قواعد خزنة الفخ (ملك اللصوص) وهجوم المافيا، وإضافة اللغتين المصرية والفرنسية</p>
-      </div>
-      <p class="intro-lead">قواعد إلزامية لازم كل أعضاء تحالف TOP#130 يلتزموا بيها</p>
-    </div>
-
-    <div class="card toc">
-      <h2>الفهرس (انتقال سريع)</h2>
-      <ul>
-        <li><a href="#ar-rule-0">0. القواعد الأساسية</a></li>
-        <li><a href="#ar-rule-1">1. رتب أعضاء التحالف</a></li>
-        <li><a href="#ar-rule-2">2. NAP5</a></li>
-        <li><a href="#ar-rule-3">3. تمركز مراكز الشرطة</a></li>
-        <li><a href="#ar-rule-4">4. جمع الموارد</a></li>
-        <li><a href="#ar-rule-5">5. اختيار الأبطال في هجمات الحشد</a></li>
-        <li><a href="#ar-rule-6">6. [حدث] حرب الكابيتول</a></li>
-        <li><a href="#ar-rule-7">7. [حدث] عملية خزنة الفخ (ملك اللصوص)</a></li>
-        <li><a href="#ar-rule-8">8. [حدث] معركة السجون</a></li>
-        <li><a href="#ar-rule-9">9. [حدث] قافلة التحالف</a></li>
-        <li><a href="#ar-rule-10">10. [حدث] الحرب الشاملة</a></li>
-        <li><a href="#ar-rule-11">11. [حدث] الغرب المتوحش</a></li>
-        <li><a href="#ar-rule-12">12. [حدث] هجوم المافيا</a></li>
-        <li><a href="#ar-rule-100">100. عدو الولاية #130 العام</a></li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-0">
-      <h2>0. القواعد الأساسية</h2>
-      <ul>
-        <li>لازم تقرأ وتفهم كل الإعلانات والقواعد كويس.</li>
-        <li>كل أعضاء التحالف لازم يلتزموا بالقواعد بغض النظر عن الرتبة.</li>
-        <li>احترموا بعض واحترموا أعضاء التحالفات التانية، وبلاش خناقات أو جدال ملوش لازمة.</li>
-        <li>لو حصلت مشكلة متتصرفش لوحدك—<strong>تواصل مع R5 أو R4</strong>.</li>
-        <li><strong>عدم الدخول لمدة 24 ساعة يؤدي للنزول في الرتبة</strong>، و<strong>عدم الدخول لمدة 48 ساعة يؤدي للطرد</strong>؛ لو عندك ظرف بلغ R4 من بدري.</li>
-        <li>مخالفة القواعد بتعمل <strong>إنذار أول مرة وطرد تاني مرة</strong>، وحسب خطورة المخالفة ممكن يحصل طرد فوري من غير إنذار بعد نقاش بين R5 وR4.</li>
-        <li>التزم بتعليمات R5 وR4 الأول، ولو عندك سؤال أو تحفظ على الإدارة أو القواعد ابعت رسالة خاصة.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-1">
-      <h2>1. رتب أعضاء التحالف</h2>
-      <ul>
-        <li><strong>R5 :</strong> قائد التحالف</li>
-        <li><strong>R4 :</strong> إدارة التحالف / المسئولون</li>
-        <li><strong>R3 :</strong> قادة الحشد</li>
-        <li><strong>R2 :</strong> أعضاء الحشد</li>
-        <li><strong>R1 :</strong> أعضاء مؤقتون</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-2">
-      <h2>2. NAP5</h2>
-      <ul>
-        <li><strong>اتفاقيات عدم الاعتداء (Non-Aggression Pacts)</strong></li>
-        <li><strong>التحالفات المستهدفة :</strong> أعلى 5 تحالفات في الولاية #130 (يُستبعد أولاً أي تحالف غير متعاون في القمة).</li>
-        <li><strong>الإدارة :</strong> قائد كل تحالف و2 من مسؤولي الإدارة.</li>
-        <li><strong>معيار الاختيار :</strong> يتم اختيار أعلى 5 تحالفات حسب القوة يوم 15 من كل شهر.</li>
-        <li><strong>طريقة العمل :</strong> المشاكل بتتحل بالتفاهم والتواصل، والقرارات الكبيرة بتتحسم بالتصويت.</li>
-        <li><strong>القواعد المتفق عليها</strong>
-          <ol>
-            <li>الأكاديميات والمزارع لا يمكن مشاركتها أو مهاجمتها.</li>
-            <li>الدعم بنظام المرتزقة ممنوع.</li>
-            <li>في سجون الحراسة المتوسطة، المراكز من 1 إلى 3 يأخذ كل واحد سجنًا واحدًا، والسجن المتبقي يتناوب عليه المركزان 4 و5 أو يُحسم بمنافسة شريفة.</li>
-            <li>في السجون الكبيرة، الأول والثاني يأخذ كل منهما 3 سجون، ومن الثالث للخامس يأخذ كل واحد سجنَين.</li>
-            <li>معلومات السجون الكبيرة تُشارك مع المركزين السادس والسابع لتشجيع المنافسة الشريفة وتقوية القوة العامة.</li>
-            <li>يتم تكوين مجموعة منفصلة خارج NAP5 (قادة المراكز 1 و2 و6 و7) لمشاركة معلومات السجون وحروب الولايات.</li>
-            <li>يتم ضمان أمان التحالفين السادس والسابع لدعم قوة الولاية.</li>
-          </ol>
-        </li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-3">
-      <h2>3. تمركز مراكز الشرطة</h2>
-      <ul>
-        <li><strong>الأعضاء الجدد :</strong> يتم وضعهم في الأطراف الخارجية، وقد تُعطى أولوية للداخل حسب القوة.</li>
-        <li><strong>بعد الأحداث (معركة السجون، حرب الكابيتول، الحرب الشاملة، إلخ) :</strong> ارجع لنفس مكانك اللي كنت فيه قبل الحدث.</li>
-        <li><strong>الانتقال لمكان جديد :</strong> يعلن R4 عن موعد وتوقيت النقل قبلها بيوم، ويكون الانتقال بالترتيب التالي حسب الوقت (لا يُعاد الترتيب لو فاتك وقتك):
-          <ol>
-            <li>قائد التحالف وأصحاب القوة 100 مليون فأكثر ينتقلون للأماكن المحددة.</li>
-            <li>(بعد 10 دقائق من بداية النقل) أصحاب القوة 50 مليون فأكثر ينتقلون.</li>
-            <li>(بعد 30 دقيقة من بداية النقل) ينتقل R4 وR3.</li>
-            <li>(بعد ساعة من بداية النقل) ينتقل R2.</li>
-          </ol>
-        </li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-4">
-      <h2>4. جمع الموارد</h2>
-      <ul>
-        <li>الجمع مسموح بحرية بغض النظر عن حدود التحالف. (قاعدة NAP)</li>
-        <li>لو سبت حقل موارد قبل ما يخلص بسبب ظرف شخصي زي دخول حدث، احفظ الإحداثيات وارجع كمل الجمع.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-5">
-      <h2>5. اختيار الأبطال في هجمات الحشد</h2>
-      <ul>
-        <li><strong>لقائد الحشد :</strong> ابدأ الحشد بأقوى 3 أبطال لديك.</li>
-        <li><strong>للمنضمين للحشد :</strong> اختر بطلك الأول من بين <strong>أندريه، فيكسن، هيكاري، أو سيا</strong>، والبطلين الباقيين باختيارك.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-6">
-      <h2>6. [حدث] حرب الكابيتول</h2>
-      <ul>
-        <li>اعرف والتزم بقواعد اختيار الأبطال في الحشد أثناء المشاركة.</li>
-        <li>انتقل للمكان المتفق عليه بين التحالفات قبل البداية بـ 30 دقيقة.</li>
-        <li>امتنع عن الدردشة الجانبية قبل البداية بـ 15 دقيقة عشان R4 يقدر يدي أوامر واضحة.</li>
-        <li>الهجوم الفردي على الكابيتول ممنوع (ما عدا أول احتلال).</li>
-        <li>المشاركة في الكابيتول مقتصرة على <strong>قوات المستوى 10 (T10) أو أعلى</strong> فقط.</li>
-        <li>الهجوم على الأبراج مسموح بالحشد والفردي.</li>
-        <li>كل مستويات القوات مسموح لها بالمشاركة في الأبراج.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-7">
-      <h2>7. [حدث] عملية خزنة الفخ (ملك اللصوص)</h2>
-      <ul>
-        <li>اعرف والتزم بقواعد اختيار الأبطال في الحشد أثناء المشاركة.</li>
-        <li>لقائد الحشد الحق في إرجاع القوات لو فيه مشكلة في اختيار الأبطال.</li>
-        <li>من 5 دقائق قبل البداية وحتى النهاية، <strong>ممنوع أي حشد غير ملك اللصوص</strong>.</li>
-        <li>قيادة الحشد مسموحة فقط لرتب <strong>R3 إلى R5</strong>.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-8">
-      <h2>8. [حدث] معركة السجون</h2>
-      <ul>
-        <li>الهجوم يكون بالحشد فقط (الهجوم الفردي للمحددين فقط عند وجود منافس).</li>
-        <li><span class="warn-text">الهجوم الفردي بدون اتفاق مسبق ممنوع منعاً باتاً نهائياً.</span></li>
-        <li>يعلن R4 عن قادة الحشد قبل بداية السجون بـ 15 دقيقة.</li>
-        <li>استخدم انتقالًا مجانيًا قبل البداية بـ 10 دقائق للوصول للسجن المطلوب.</li>
-        <li>لتوزيع المكافآت يتم تأكيد الحضور بلقطات شاشة قبل وبعد المعركة، فلا ترجع لمكانك إلا بعد صدور أمر العودة بعد الانتهاء.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-9">
-      <h2>9. [حدث] قافلة التحالف</h2>
-      <ul>
-        <li>ممنوع مهاجمة قوافل نفس الولاية (#130). (قاعدة NAP)</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-10">
-      <h2>10. [حدث] الحرب الشاملة</h2>
-      <ul>
-        <li>مهاجمة كل حقول جمع الموارد مسموحة بحرية. (قاعدة NAP)</li>
-        <li>ممنوع الهجوم المباشر على مراكز شرطة أعلى 15 تحالفًا. (قاعدة NAP)</li>
-        <li>ممنوع الهجوم المباشر على مراكز شرطة أكاديميات ومزارع NAP5. (قاعدة NAP)</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-11">
-      <h2>11. [حدث] الغرب المتوحش</h2>
-      <ul>
-        <li>ممنوع نهائيًا قتل Sunset Killer لم تكتشفه بنفسك (إلا إذا طلب منك مكتشفه قتله نيابة عنه).</li>
-      </ul>
-    </div>
-
-    <div class="card" id="ar-rule-12">
-      <h2>12. [حدث] هجوم المافيا</h2>
-      <ul>
-        <li>الأعضاء الذين قاموا بتبادل القوات لازم يفضلوا أونلاين لحد نهاية الجولة 17.</li>
-        <li>ممنوع على الأعضاء الذين قاموا بتبادل القوات علاج القوات لحد انتهاء الحدث.</li>
-        <li>في الجولتين 10 و20، عدد القوات المتمركزة في مقر التحالف محدود بحد أقصى 60 ألف (باستثناء قائد الحشد).</li>
-      </ul>
-    </div>
-
-    <div class="card enemy" id="ar-rule-100">
-      <h2>100. #130 عدو عام</h2>
-      <ol>
-        <li><strong>ID: 67616851359</strong></li>
-      </ol>
-    </div>
-  </div>
-
-  <!-- ================= 🇫🇷 Français 영역 ================= -->
-  <div data-lang="fr" dir="ltr">
-    <div class="card">
-      <h1>Rules of TOP#130</h1>
-      <div class="update-box">
-        <p><strong>Dernière mise à jour :</strong> 2026-12-01</p>
-        <p><strong>Dernières modifications :</strong> ajout du retour sur les tuiles de récolte inachevées, mise à jour des règles du Coffre-piège (Roi des voleurs) et du Raid de la mafia, ajout des versions égyptienne et française</p>
-      </div>
-      <p class="intro-lead">Règles obligatoires que tous les membres de l'alliance TOP#130 doivent respecter</p>
-    </div>
-
-    <div class="card toc">
-      <h2>Sommaire (Accès rapide)</h2>
-      <ul>
-        <li><a href="#fr-rule-0">0. Règles de base</a></li>
-        <li><a href="#fr-rule-1">1. Rangs de l'alliance</a></li>
-        <li><a href="#fr-rule-2">2. NAP5</a></li>
-        <li><a href="#fr-rule-3">3. Placement des postes de police</a></li>
-        <li><a href="#fr-rule-4">4. Récolte</a></li>
-        <li><a href="#fr-rule-5">5. Choix des héros pour les ralliements</a></li>
-        <li><a href="#fr-rule-6">6. [Événement] Guerre du Capitole</a></li>
-        <li><a href="#fr-rule-7">7. [Événement] Opération Coffre-piège (Roi des voleurs)</a></li>
-        <li><a href="#fr-rule-8">8. [Événement] Bataille des prisons</a></li>
-        <li><a href="#fr-rule-9">9. [Événement] Convoi d'alliance</a></li>
-        <li><a href="#fr-rule-10">10. [Événement] Guerre totale (Kill Event)</a></li>
-        <li><a href="#fr-rule-11">11. [Événement] Far West</a></li>
-        <li><a href="#fr-rule-12">12. [Événement] Raid de la mafia</a></li>
-        <li><a href="#fr-rule-100">100. Ennemi public #130</a></li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-0">
-      <h2>0. Règles de base</h2>
-      <ul>
-        <li>Toutes les annonces et règles doivent être lues et assimilées.</li>
-        <li>Tous les membres de l'alliance doivent respecter les règles quel que soit leur rang.</li>
-        <li>Faites preuve de respect envers les membres de l'alliance et des autres alliances ; évitez les disputes inutiles.</li>
-        <li>En cas de problème, n'agissez pas seul—<strong>contactez R5 ou un R4</strong>.</li>
-        <li><strong>24 heures d'inactivité entraînent une rétrogradation</strong> et <strong>48 heures d'inactivité entraînent l'expulsion</strong> ; prévenez un R4 à l'avance en cas d'empêchement.</li>
-        <li>Le non-respect des règles entraîne un <strong>avertissement à la 1re infraction et l'expulsion à la 2e</strong>. Selon la gravité, une expulsion immédiate sans avertissement peut être décidée après discussion entre R5 et les R4.</li>
-        <li>Suivez en priorité les consignes de R5 et des R4 ; en cas de question sur la gestion ou les règles, envoyez un message privé.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-1">
-      <h2>1. Rangs de l'alliance</h2>
-      <ul>
-        <li><strong>R5 :</strong> Chef d'alliance</li>
-        <li><strong>R4 :</strong> Officiers / Direction de l'alliance</li>
-        <li><strong>R3 :</strong> Chefs de ralliement</li>
-        <li><strong>R2 :</strong> Membres / Participants aux ralliements</li>
-        <li><strong>R1 :</strong> Membres temporaires</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-2">
-      <h2>2. NAP5</h2>
-      <ul>
-        <li><strong>Non-Aggression Pacts (Pactes de non-agression)</strong></li>
-        <li><strong>Alliances concernées :</strong> Top 5 des alliances de l'État #130 (les alliances non coopératives en tête sont exclues en priorité).</li>
-        <li><strong>Gestion :</strong> Chaque chef d'alliance et 2 officiers de gestion.</li>
-        <li><strong>Critères de sélection :</strong> Le top 5 est déterminé selon la puissance le 15 de chaque mois.</li>
-        <li><strong>Fonctionnement :</strong> Les litiges se règlent par le dialogue, et les décisions majeures se prennent par vote.</li>
-        <li><strong>Règles convenues</strong>
-          <ol>
-            <li>Les académies et fermes ne peuvent ni être partagées ni être attaquées.</li>
-            <li>Le soutien de type mercenaire est interdit.</li>
-            <li>Pour les prisons de sécurité moyenne, les rangs 1 à 3 en prennent 1 chacun, et la dernière est attribuée par rotation ou compétition amicale entre les rangs 4 et 5.</li>
-            <li>Pour les grandes prisons, les rangs 1 et 2 en prennent 3 chacun, et les rangs 3 à 5 en prennent 2 chacun.</li>
-            <li>Les informations sur les grandes prisons sont transmises aux rangs 6 et 7 afin d'encourager une saine compétition et renforcer la puissance.</li>
-            <li>Un groupe distinct hors NAP5 (chefs des rangs 1, 2, 6 et 7) est formé pour partager les infos sur les prisons et les guerres inter-États (SvS).</li>
-            <li>La sécurité des rangs 6 et 7 est garantie afin de soutenir la puissance globale de l'État.</li>
-          </ol>
-        </li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-3">
-      <h2>3. Placement des postes de police</h2>
-      <ul>
-        <li><strong>Nouvelles recrues :</strong> Placées à l'extrémité extérieure, avec priorité possible vers l'intérieur selon la puissance.</li>
-        <li><strong>Après les événements (Bataille des prisons, Capitole, Guerre totale, etc.) :</strong> Revenez à l'emplacement occupé avant l'événement.</li>
-        <li><strong>Déménagement vers une nouvelle zone :</strong> Les R4 annoncent la date et l'heure la veille. Déplacez-vous dans l'ordre suivant par créneau horaire (pas de repositionnement si le créneau est manqué) :
-          <ol>
-            <li>Le chef d'alliance et les joueurs à 100M+ de puissance rejoignent les emplacements désignés.</li>
-            <li>(10 minutes après le début) Joueurs à 50M+ de puissance.</li>
-            <li>(30 minutes après le début) R4 et R3.</li>
-            <li>(1 heure après le début) R2.</li>
-          </ol>
-        </li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-4">
-      <h2>4. Récolte</h2>
-      <ul>
-        <li>La récolte est libre quel que soit le territoire d'alliance. (Règle NAP)</li>
-        <li>Si vous quittez une tuile de récolte inachevée pour raison personnelle (ex. participation à un événement), enregistrez sa position et revenez impérativement la terminer.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-5">
-      <h2>5. Choix des héros pour les ralliements</h2>
-      <ul>
-        <li><strong>Chefs de ralliement :</strong> Lancez le ralliement avec vos 3 héros les plus puissants.</li>
-        <li><strong>Participants au ralliement :</strong> Placez <strong>André, Vixen, Hikari ou Sea</strong> en premier héros, et choisissez librement les deux autres.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-6">
-      <h2>6. [Événement] Guerre du Capitole</h2>
-      <ul>
-        <li>Connaissez et appliquez les règles de choix des héros en ralliement lors de votre participation.</li>
-        <li>Rejoignez la position convenue entre alliances 30 minutes avant le début.</li>
-        <li>Évitez le bavardage 15 minutes avant le début afin que les R4 puissent donner des ordres clairs.</li>
-        <li>Les attaques solo sur le Capitole sont interdites (sauf lors de la capture initiale).</li>
-        <li>Seules les troupes de <strong>Niveau 10 (T10) ou supérieur</strong> peuvent participer au Capitole.</li>
-        <li>Les ralliements et attaques solo sont autorisés sur les tourelles.</li>
-        <li>Tous les niveaux de troupes peuvent participer sur les tourelles.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-7">
-      <h2>7. [Événement] Opération Coffre-piège (Roi des voleurs)</h2>
-      <ul>
-        <li>Connaissez et appliquez les règles de choix des héros en ralliement lors de votre participation.</li>
-        <li>Les chefs de ralliement peuvent renvoyer les marches en cas de problème dans le choix des héros.</li>
-        <li>De 5 minutes avant le début jusqu'à la fin, <strong>tous les ralliements autres que le Roi des voleurs sont interdits</strong>.</li>
-        <li>Seuls les <strong>R3 à R5</strong> sont autorisés comme chefs de ralliement.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-8">
-      <h2>8. [Événement] Bataille des prisons</h2>
-      <ul>
-        <li>Utilisez impérativement des ralliements (attaques solo réservées aux joueurs désignés face à des concurrents).</li>
-        <li><span class="warn-text">Les attaques solo non convenues à l'avance sont ABSOLUMENT INTERDITES.</span></li>
-        <li>Les chefs de ralliement sont annoncés par les R4 15 minutes avant le début de la prison.</li>
-        <li>Utilisez une téléportation gratuite 10 minutes avant le début pour rejoindre la prison visée.</li>
-        <li>Pour la distribution des récompenses, la présence est vérifiée par captures d'écran avant et après ; ne revenez pas avant l'ordre de retour donné après la fin.</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-9">
-      <h2>9. [Événement] Convoi d'alliance</h2>
-      <ul>
-        <li>Il est interdit d'attaquer les convois du même État (#130). (Règle NAP)</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-10">
-      <h2>10. [Événement] Guerre totale (Kill Event)</h2>
-      <ul>
-        <li>Toutes les tuiles de récolte peuvent être attaquées librement. (Règle NAP)</li>
-        <li>Les attaques directes sur les postes de police du Top 15 des alliances sont interdites. (Règle NAP)</li>
-        <li>Les attaques directes sur les postes de police des académies et fermes du NAP5 sont interdites. (Règle NAP)</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-11">
-      <h2>11. [Événement] Far West</h2>
-      <ul>
-        <li>Ne tuez jamais un Sunset Killer que vous n'avez pas découvert vous-même (sauf si le découvreur vous demande de le tuer à sa place).</li>
-      </ul>
-    </div>
-
-    <div class="card" id="fr-rule-12">
-      <h2>12. [Événement] Raid de la mafia</h2>
-      <ul>
-        <li>Les membres ayant effectué un échange de troupes doivent rester en ligne jusqu'à la fin de la manche 17.</li>
-        <li>Il est interdit aux membres ayant effectué un échange de troupes de soigner leurs troupes jusqu'à la fin de l'événement.</li>
-        <li>Aux manches 10 et 20, les troupes en garnison au QG d'alliance sont limitées à 60 000 maximum (hors chef de ralliement).</li>
-      </ul>
-    </div>
-
-    <div class="card enemy" id="fr-rule-100">
-      <h2>100. #130 Ennemi public</h2>
-      <ol>
-        <li><strong>ID: 67616851359</strong></li>
-      </ol>
-    </div>
-  </div>
-
   <script>
     function setLang(lang) {
       document.querySelectorAll('[data-lang]').forEach(el => {
-        const isTarget = el.getAttribute('data-lang') === lang;
-        el.classList.toggle('show', isTarget);
+        el.classList.toggle('show', el.getAttribute('data-lang') === lang);
       });
 
       document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -903,9 +516,23 @@
       });
 
       document.documentElement.lang = lang;
-      document.documentElement.dir = (lang === 'ar-eg') ? 'rtl' : 'ltr';
       localStorage.setItem('preferredLang', lang);
     }
+
+    // 목차 링크 클릭 시 해당 카드를 화면 세로 중앙으로 부드럽게 이동
+    document.querySelectorAll('.toc a').forEach(link => {
+      link.addEventListener('click', function (e) {
+        const targetId = this.getAttribute('href').slice(1);
+        const targetEl = document.getElementById(targetId);
+        if (targetEl) {
+          e.preventDefault();
+          targetEl.scrollIntoView({
+            behavior: 'smooth',
+            block: 'center'
+          });
+        }
+      });
+    });
 
     const savedLang = localStorage.getItem('preferredLang');
     if (savedLang && document.querySelector('[data-lang="' + savedLang + '"]')) {
@@ -914,4 +541,3 @@
   </script>
 </body>
 </html>
-
