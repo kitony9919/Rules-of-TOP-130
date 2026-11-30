@@ -47,6 +47,7 @@
       border-radius: 12px;
       padding: 20px;
       margin-bottom: 16px;
+      scroll-margin-top: 16px;
     }
     .card.enemy {
       border-color: #cf222e;
@@ -136,7 +137,7 @@
       <h1>Rules of TOP#130</h1>
       <div class="update-box">
         <p><strong>최종수정일:</strong> 2026-12-01</p>
-        <p><strong>최종수정내용:</strong> 채집 미완료 복귀 규칙 추가, 함정 금고 작전 및 마피아 습격 규칙 업데이트, 목차 중앙 이동 적용</p>
+        <p><strong>최종수정내용:</strong> 채집 미완료 복귀 규칙 추가, 함정 금고 작전 및 마피아 습격 규칙 업데이트, 목차 이동 시 카드 상단 시작 정렬 적용</p>
       </div>
       <p class="intro-lead">TOP#130 연맹원 모두가 반드시 지켜야할 규칙</p>
     </div>
@@ -319,7 +320,7 @@
       <h1>Rules of TOP#130</h1>
       <div class="update-box">
         <p><strong>Last Updated:</strong> 2026-12-01</p>
-        <p><strong>Latest Changes:</strong> Added returning to unfinished gathering nodes, updated Trap Vault (King of Robbers) &amp; Mafia Raid rules, centered TOC jump</p>
+        <p><strong>Latest Changes:</strong> Added returning to unfinished gathering nodes, updated Trap Vault (King of Robbers) &amp; Mafia Raid rules, aligned TOC jump to card top</p>
       </div>
       <p class="intro-lead">Mandatory rules that all TOP#130 alliance members must follow</p>
     </div>
@@ -510,7 +511,7 @@
       localStorage.setItem('preferredLang', lang);
     }
 
-    // 목차 링크 클릭 시 해당 카드를 화면 세로 중앙으로 부드럽게 이동
+    // 목차 링크 클릭 시 해당 카드의 맨 윗부분이 화면 상단 여백에 맞춰 보이도록 부드럽게 이동
     document.querySelectorAll('.toc a').forEach(link => {
       link.addEventListener('click', function (e) {
         const targetId = this.getAttribute('href').slice(1);
@@ -519,7 +520,7 @@
           e.preventDefault();
           targetEl.scrollIntoView({
             behavior: 'smooth',
-            block: 'center'
+            block: 'start'
           });
         }
       });
